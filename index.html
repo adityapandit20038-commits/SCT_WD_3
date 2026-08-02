@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Premium Tic Tac Toe AI</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect"
+href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="background">
+<div class="circle c1"></div>
+<div class="circle c2"></div>
+<div class="circle c3"></div>
+</div>
+
+<div class="container">
+
+<h1>
+<span>Tic</span>
+<span>Tac</span>
+<span>Toe</span>
+</h1>
+
+<div class="statusCard">
+
+<p>Your Symbol</p>
+
+<h2>X</h2>
+
+<div id="status">
+Your Turn
+</div>
+
+</div>
+
+<div class="board">
+
+<button class="cell" data-index="0"></button>
+<button class="cell" data-index="1"></button>
+<button class="cell" data-index="2"></button>
+
+<button class="cell" data-index="3"></button>
+<button class="cell" data-index="4"></button>
+<button class="cell" data-index="5"></button>
+
+<button class="cell" data-index="6"></button>
+<button class="cell" data-index="7"></button>
+<button class="cell" data-index="8"></button>
+
+</div>
+
+<div class="buttons">
+
+<button id="restart">
+New Game
+</button>
+
+<button id="resetScore">
+Reset Score
+</button>
+
+</div>
+
+<div class="scoreBoard">
+
+<div class="score">
+
+<h3>You</h3>
+
+<span id="playerScore">
+0
+</span>
+
+</div>
+
+<div class="score">
+
+<h3>Draw</h3>
+
+<span id="drawScore">
+0
+</span>
+
+</div>
+
+<div class="score">
+
+<h3>Computer</h3>
+
+<span id="computerScore">
+0
+</span>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="popup" id="popup">
+
+<div class="popupContent">
+
+<h2 id="popupText">
+You Win
+</h2>
+
+<button id="playAgain">
+Play Again
+</button>
+
+</div>
+
+</div>
+
+<audio id="clickSound" src="assets/click.mp3"></audio>
+
+<audio id="winSound" src="assets/win.mp3"></audio>
+
+<audio id="drawSound" src="assets/draw.mp3"></audio>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
